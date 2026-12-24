@@ -103,17 +103,9 @@ In a two-person project at Binghamton, we studied GAN training stability on CIFA
 
 **AWS certifications** · AWS Certified AI Practitioner · AWS Certified Cloud Practitioner
 
-## 🧬 GitHub activity
-
-<a href="https://github.com/rajaraman04?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile/activity-light.svg"><img src="./assets/profile/activity-dark.svg" width="100%" alt="52-week public GitHub calendar snapshot through 2026-12-24. 36 active days."></picture></a>
-
-<sub>Public GitHub activity through 24 December 2026. Each column is a week. Larger nodes represent higher daily activity levels. The connections are decorative.</sub>
-
 ## 🥾 Beyond the keyboard
 
 Outside work, I’m usually at the gym chasing a better lift or out on a hiking trail. The same stubbornness that makes me profile a slow function until I find the bottleneck is what gets me up the next hill.
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/trail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile/trail-light.svg"><img src="./assets/profile/trail-dark.svg" width="100%" alt="See you on the trail."></picture>
 
 ### Let’s build AI people can rely on.
 
